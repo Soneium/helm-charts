@@ -1,5 +1,11 @@
 # universal-helm
 
+> [!WARNING]
+> **Archived: no longer maintained (December 2026).**
+> Soneium's network infrastructure is now operated by OP Enterprise, and these charts are not used to run it any more.
+> The charts and their image versions are not updated for current Soneium hardforks, and they receive no fixes, including security fixes.
+> Do not use them for new deployments. To run a Soneium node, follow the current guidance in the [Soneium docs](https://docs.soneium.org/).
+
 This repository contains the `universal-helm` Helm chart, which can generate Kubernetes manifests to deploy and expose a blockchain node using Ingress.
 
 ## Motivation to Use a Common Helm Chart for All Blockchain Nodes
